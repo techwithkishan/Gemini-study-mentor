@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Study Mentor",
+  "description": "The ultimate AI study companion. Transform handwritten notes, voice recordings, and diagrams into summaries, quizzes, flowcharts, slideshows, and simulations instantly using Gemini Multimodal technology.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
